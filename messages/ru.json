@@ -1,0 +1,19 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"hello_world": "Привет, {name} от ru!",
+	"login_page_title": "вход в систему",
+	"login_page_username_placeholder": "имя пользователя",
+	"login_page_password_placeholder": "пароль",
+	"login_page_submit_button": "войти",
+	"login_page_forgot_password_link": "забыли пароль?",
+	"register_page_title": "регистрация",
+	"register_page_username_placeholder": "имя пользователя",
+	"register_page_email_placeholder": "электронная почта",
+	"register_page_password_placeholder": "пароль",
+	"register_page_password_confirmation_placeholder": "подтверждение пароля",
+	"register_page_submit_button": "зарегистрироваться",
+	"login_page_to_register": "зарегистрироваться?",
+	"user_get_user_query_error_toast": "При запросе пользователя произошла ошибка",
+	"user_update_user_command_error_toast": "При изменении данных пользователя произошла ошибка",
+	"user_delete_user_command_error_toast": "При удалении пользователя произошла ошибка"
+}

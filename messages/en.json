@@ -1,0 +1,18 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"hello_world": "Hello, {name} from en!",
+	"login_page_title": "Login",
+	"login_page_username_placeholder": "Username",
+	"login_page_password_placeholder": "Password",
+	"login_page_login_button": "Log In",
+	"login_page_forgot_password_link": "Forgot Password?",
+	"register_page_title": "Register",
+	"register_page_username_placeholder": "Username",
+	"register_page_email_placeholder": "Email",
+	"register_page_password_placeholder": "Password",
+	"register_page_register_button": "Sign Up",
+	"login_page_to_register": "Register",
+	"user_get_user_query_error_toast": "An error occurred while processing the user's request",
+	"user_update_user_command_error_toast": "An error occurred while changing user data",
+	"user_delete_user_command_error_toast": "An error occurred while deleting user"
+}
