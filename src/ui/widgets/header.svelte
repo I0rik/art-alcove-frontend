@@ -5,7 +5,7 @@
 	<div id="art-alcove-logo" class="cursor-pointer">ArtAlcove</div>
 	<nav>
 		<a href="library/literature">Читать</a>
-		<a href="library/music">Читать</a>
+		<a href="library/music">Слушать</a>
 		<a href="library/fine-arts">смотреть</a>
 	</nav>
 	<div id="header-controls">

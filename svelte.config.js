@@ -15,7 +15,8 @@ const config = {
 		alias: {
 			$domain: 'src/domain',
 			$providers: 'src/providers',
-			$ui: 'src/ui'
+			$ui: 'src/ui',
+			$repository: 'src/repositories'
 		}
 	}
 };
